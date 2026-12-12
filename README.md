@@ -1,15 +1,19 @@
-# Blockbay — legal & support pages
+# Blockbay — old legal & support addresses
 
-Public site for **Blockbay: Block Puzzle** (KageStudio), served by GitHub Pages:
+These pages have moved to the Blockbay website:
 
-- Support / FAQ — https://wingmanoo7.github.io/blockbay-legal/
-- Privacy Policy — https://wingmanoo7.github.io/blockbay-legal/privacy.html
-- Terms of Service — https://wingmanoo7.github.io/blockbay-legal/terms.html
+- Support / FAQ — https://blockbay-game.vercel.app/support
+- Privacy Policy — https://blockbay-game.vercel.app/privacy
+- Terms of Service — https://blockbay-game.vercel.app/terms
 
-Google Play requires the privacy policy URL to stay reachable for as long as
-the app is listed, so this repository must remain public and these paths must
-not change. The same URLs are linked from the app's Settings screen
-(`kPrivacyPolicyUrl` and friends in `settings_screen.dart`).
+The old GitHub Pages addresses below now forward there, so links inside
+Blockbay 1.2.0 and 1.3.0 keep working. Keep this repository public and keep
+these paths:
 
-Source of truth for this content is the `legal/` directory of the app
-repository; changes are made there and mirrored here.
+- https://wingmanoo7.github.io/blockbay-legal/ → /support
+- https://wingmanoo7.github.io/blockbay-legal/privacy.html → /privacy
+- https://wingmanoo7.github.io/blockbay-legal/terms.html → /terms
+
+Source of truth is the `legal/` directory of the app repository; changes are
+made there and mirrored here. The old page text is in this repository's git
+history.
